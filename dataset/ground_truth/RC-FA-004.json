@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-FA-004",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "fa",
+    "templateId": "RC-TEMPLATE-02",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": "CLEAN",
+    "split": "TRAIN",
+    "sourceFile": "RC-FA-004.png",
+    "groundTruthFile": "RC-FA-004.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "رسید دریافت وجه\nشماره رسید: RC-2026-004\nتاریخ پرداخت: 2026-12-02\nارز: IRR\nمبلغ دریافتی: 1,744,000 ریال\nروش پرداخت: نامشخص"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-004",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره رسید: RC-2026-004"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-02",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ پرداخت: 2026-12-02"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1744000",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ دریافتی: 1,744,000 ریال"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "UNKNOWN",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "روش پرداخت: نامشخص"
+          }
+        ]
+      }
+    }
+  }
+}

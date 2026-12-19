@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-FA-002",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "fa",
+    "templateId": "RC-TEMPLATE-01",
+    "fileFormat": "SCANNED_PDF",
+    "dateCalendar": "JALALI",
+    "digitStyle": "ARABIC",
+    "imageQuality": "LOW_RESOLUTION",
+    "split": "TRAIN",
+    "sourceFile": "RC-FA-002.pdf",
+    "groundTruthFile": "RC-FA-002.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "رسید دریافت وجه\nشماره رسید: RC-٢٠٢٦-٠٠٢\nتاریخ پرداخت: ۱۴۰۵/۰۹/۲۵\nارز: IRR\nمبلغ دریافتی: ١,٥٥٣,٢٥٠ ریال\nروش پرداخت: کارت"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-002",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره رسید: RC-٢٠٢٦-٠٠٢"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-16",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ پرداخت: ۱۴۰۵/۰۹/۲۵"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1553250",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ دریافتی: ١,٥٥٣,٢٥٠ ریال"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "CARD",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "روش پرداخت: کارت"
+          }
+        ]
+      }
+    }
+  }
+}

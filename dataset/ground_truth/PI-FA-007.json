@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-FA-007",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "fa",
+    "templateId": "PI-TEMPLATE-04",
+    "fileFormat": "TEXT_PDF",
+    "dateCalendar": "JALALI",
+    "digitStyle": "ARABIC",
+    "imageQuality": null,
+    "split": "VALIDATION",
+    "sourceFile": "PI-FA-007.pdf",
+    "groundTruthFile": "PI-FA-007.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "فاکتور خرید\nشماره فاکتور: PI-٢٠٢٦-٠٠٧\nتأمین‌کننده: تجهیزات اداری باران\nتاریخ صدور: ۱۴۰۵/۰۹/۲۵\nارز: EUR\nمبلغ قبل از مالیات: ٢٥٥.٩٥\nمالیات: ٢٣.٠٤\nمبلغ کل: ٢٧٨.٩٩\nتاریخ سررسید: ٢٠٢٧-٠١-٢٢"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-007",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره فاکتور: PI-٢٠٢٦-٠٠٧"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "تجهیزات اداری باران",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تأمین‌کننده: تجهیزات اداری باران"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-16",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ صدور: ۱۴۰۵/۰۹/۲۵"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: EUR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "255.95",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ قبل از مالیات: ٢٥٥.٩٥"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "23.04",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مالیات: ٢٣.٠٤"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "278.99",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ کل: ٢٧٨.٩٩"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-22",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ سررسید: ٢٠٢٧-٠١-٢٢"
+          }
+        ]
+      }
+    }
+  }
+}

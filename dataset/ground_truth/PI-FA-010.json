@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-FA-010",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "fa",
+    "templateId": "PI-TEMPLATE-05",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "JALALI",
+    "digitStyle": "MIXED",
+    "imageQuality": "NOISY",
+    "split": "TEST",
+    "sourceFile": "PI-FA-010.png",
+    "groundTruthFile": "PI-FA-010.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "فاکتور خرید\nشماره فاکتور: PI-۲۰۲۶-۰۱۰\nتأمین‌کننده: گروه آوید\nتاریخ صدور: ۱۴۰۵/۰۹/۱۰\nارز: IRR\nمبلغ قبل از مالیات: ۲,۱۲۵,۰۰۰\nمالیات: ۱۹۱,۲۵۰\nمبلغ کل: ۲,۳۱۶,۲۵۰\nتاریخ سررسید: 2027-01-25"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-010",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره فاکتور: PI-۲۰۲۶-۰۱۰"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "گروه آوید",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تأمین‌کننده: گروه آوید"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-01",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ صدور: ۱۴۰۵/۰۹/۱۰"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "2125000",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ قبل از مالیات: ۲,۱۲۵,۰۰۰"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "191250",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مالیات: ۱۹۱,۲۵۰"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "2316250",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ کل: ۲,۳۱۶,۲۵۰"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-25",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ سررسید: 2027-01-25"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-FA-005",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "fa",
+    "templateId": "RC-TEMPLATE-03",
+    "fileFormat": "SCANNED_PDF",
+    "dateCalendar": "JALALI",
+    "digitStyle": "PERSIAN",
+    "imageQuality": "CLEAN",
+    "split": "TRAIN",
+    "sourceFile": "RC-FA-005.pdf",
+    "groundTruthFile": "RC-FA-005.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "رسید دریافت وجه\nشماره رسید: RC-۲۰۲۶-۰۰۵\nتاریخ پرداخت: ۱۴۰۵/۰۹/۱۰\nارز: EUR\nمبلغ دریافتی: ۲۳۶.۸۰ EUR\nروش پرداخت: انتقال بانکی"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-005",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره رسید: RC-۲۰۲۶-۰۰۵"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-01",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ پرداخت: ۱۴۰۵/۰۹/۱۰"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: EUR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "236.80",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ دریافتی: ۲۳۶.۸۰ EUR"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "BANK_TRANSFER",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "روش پرداخت: انتقال بانکی"
+          }
+        ]
+      }
+    }
+  }
+}

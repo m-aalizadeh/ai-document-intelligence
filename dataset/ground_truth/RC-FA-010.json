@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-FA-010",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "fa",
+    "templateId": "RC-TEMPLATE-05",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "JALALI",
+    "digitStyle": "MIXED",
+    "imageQuality": "ROTATED",
+    "split": "TEST",
+    "sourceFile": "RC-FA-010.png",
+    "groundTruthFile": "RC-FA-010.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "رسید دریافت وجه\nشماره رسید: RC-۲۰۲۶-۰۱۰\nتاریخ پرداخت: ۱۴۰۵/۰۹/۱۰\nارز: IRR\nمبلغ دریافتی: ۲,۳۱۶,۲۵۰ ریال\nروش پرداخت: کیف پول دیجیتال"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-010",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره رسید: RC-۲۰۲۶-۰۱۰"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-01",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ پرداخت: ۱۴۰۵/۰۹/۱۰"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "2316250",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ دریافتی: ۲,۳۱۶,۲۵۰ ریال"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "DIGITAL_WALLET",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "روش پرداخت: کیف پول دیجیتال"
+          }
+        ]
+      }
+    }
+  }
+}

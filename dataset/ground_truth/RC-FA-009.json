@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-FA-009",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "fa",
+    "templateId": "RC-TEMPLATE-05",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": "BLURRED",
+    "split": "TEST",
+    "sourceFile": "RC-FA-009.png",
+    "groundTruthFile": "RC-FA-009.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "رسید دریافت وجه\nشماره رسید: RC-2026-009\nتاریخ پرداخت: 2026-12-17\nارز: EUR\nمبلغ دریافتی: 321.17 EUR\nروش پرداخت: کارت"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-009",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره رسید: RC-2026-009"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-17",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ پرداخت: 2026-12-17"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: EUR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "321.17",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ دریافتی: 321.17 EUR"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "CARD",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "روش پرداخت: کارت"
+          }
+        ]
+      }
+    }
+  }
+}

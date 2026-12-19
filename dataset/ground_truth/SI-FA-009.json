@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "SI-FA-009",
+  "metadata": {
+    "documentType": "SALES_INVOICE",
+    "language": "fa",
+    "templateId": "SI-TEMPLATE-05",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": "NOISY",
+    "split": "TEST",
+    "sourceFile": "SI-FA-009.png",
+    "groundTruthFile": "SI-FA-009.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "فاکتور فروش\nشماره فاکتور: SI-2026-009\nمشتری: شرکت مهتاب صنعت\nتاریخ صدور: 2026-11-27\nارز: EUR\nمبلغ قبل از مالیات: 294.65\nمالیات: 26.52\nمبلغ کل: 321.17\nتاریخ سررسید: 2027-01-24"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "SALES_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "SI-2026-009",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره فاکتور: SI-2026-009"
+          }
+        ]
+      },
+      "customerName": {
+        "value": "شرکت مهتاب صنعت",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مشتری: شرکت مهتاب صنعت"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-11-27",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ صدور: 2026-11-27"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: EUR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "294.65",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ قبل از مالیات: 294.65"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "26.52",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مالیات: 26.52"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "321.17",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ کل: 321.17"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-24",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ سررسید: 2027-01-24"
+          }
+        ]
+      }
+    }
+  }
+}

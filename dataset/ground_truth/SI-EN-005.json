@@ -1,0 +1,94 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "SI-EN-005",
+  "metadata": {
+    "documentType": "SALES_INVOICE",
+    "language": "en",
+    "templateId": "SI-TEMPLATE-03",
+    "fileFormat": "SCANNED_PDF",
+    "dateCalendar": "NOT_PRESENT",
+    "digitStyle": "LATIN",
+    "imageQuality": "NOISY",
+    "split": "TRAIN",
+    "sourceFile": "SI-EN-005.pdf",
+    "groundTruthFile": "SI-EN-005.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "SALES INVOICE\nInvoice Number: SI-2026-005\nCustomer: Silverline Retail Co.\nCurrency: IRR\nSubtotal: 1,687,500\nTax Amount: 151,875\nTotal Amount: 1,839,375\nDue Date: 2027-01-20"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "SALES_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "SI-2026-005",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: SI-2026-005"
+          }
+        ]
+      },
+      "customerName": {
+        "value": "Silverline Retail Co.",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Customer: Silverline Retail Co."
+          }
+        ]
+      },
+      "issueDate": {
+        "value": null,
+        "evidence": []
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "1687500",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 1,687,500"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "151875",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 151,875"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1839375",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 1,839,375"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-20",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-20"
+          }
+        ]
+      }
+    }
+  }
+}

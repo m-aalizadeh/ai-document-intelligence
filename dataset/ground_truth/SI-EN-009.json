@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "SI-EN-009",
+  "metadata": {
+    "documentType": "SALES_INVOICE",
+    "language": "en",
+    "templateId": "SI-TEMPLATE-05",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "MIXED",
+    "imageQuality": "ROTATED",
+    "split": "TEST",
+    "sourceFile": "SI-EN-009.png",
+    "groundTruthFile": "SI-EN-009.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "SALES INVOICE\nInvoice Number: SI-2026-009\nCustomer: Summit Office Group\nIssue Date: 2026-12-07\nCurrency: IRR\nSubtotal: 2,037,500\nTax Amount: 183,375\nTotal Amount: 2,220,875\nDue Date: 2027-01-24"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "SALES_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "SI-2026-009",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: SI-2026-009"
+          }
+        ]
+      },
+      "customerName": {
+        "value": "Summit Office Group",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Customer: Summit Office Group"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-07",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Issue Date: 2026-12-07"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "2037500",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 2,037,500"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "183375",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 183,375"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "2220875",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 2,220,875"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-24",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-24"
+          }
+        ]
+      }
+    }
+  }
+}

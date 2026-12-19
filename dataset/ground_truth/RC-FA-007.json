@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-FA-007",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "fa",
+    "templateId": "RC-TEMPLATE-04",
+    "fileFormat": "TEXT_PDF",
+    "dateCalendar": "JALALI",
+    "digitStyle": "ARABIC",
+    "imageQuality": null,
+    "split": "VALIDATION",
+    "sourceFile": "RC-FA-007.pdf",
+    "groundTruthFile": "RC-FA-007.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "رسید دریافت وجه\nشماره رسید: RC-٢٠٢٦-٠٠٧\nتاریخ پرداخت: ۱۴۰۵/۰۹/۲۵\nارز: EUR\nمبلغ دریافتی: ٢٧٨.٩٩ EUR\nروش پرداخت: سایر"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-007",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره رسید: RC-٢٠٢٦-٠٠٧"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-16",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ پرداخت: ۱۴۰۵/۰۹/۲۵"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: EUR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "278.99",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ دریافتی: ٢٧٨.٩٩ EUR"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "OTHER",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "روش پرداخت: سایر"
+          }
+        ]
+      }
+    }
+  }
+}

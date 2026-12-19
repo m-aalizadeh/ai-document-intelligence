@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-EN-006",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "en",
+    "templateId": "PI-TEMPLATE-03",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "MIXED",
+    "imageQuality": "NOISY",
+    "split": "TRAIN",
+    "sourceFile": "PI-EN-006.png",
+    "groundTruthFile": "PI-EN-006.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "PURCHASE INVOICE\nInvoice Number: PI-2026-006\nSupplier: Brightway Industries\nIssue Date: 2026-12-18\nCurrency: EUR\nSubtotal: 236.60\nTax Amount: 21.29\nTotal Amount: 257.89\nDue Date: 2027-01-21"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-006",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: PI-2026-006"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "Brightway Industries",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Supplier: Brightway Industries"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-18",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Issue Date: 2026-12-18"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: EUR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "236.60",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 236.60"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "21.29",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 21.29"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "257.89",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 257.89"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-21",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-21"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "SI-EN-010",
+  "metadata": {
+    "documentType": "SALES_INVOICE",
+    "language": "en",
+    "templateId": "SI-TEMPLATE-05",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "NOT_PRESENT",
+    "digitStyle": "LATIN",
+    "imageQuality": "LOW_RESOLUTION",
+    "split": "TEST",
+    "sourceFile": "SI-EN-010.png",
+    "groundTruthFile": "SI-EN-010.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "SALES INVOICE\nInvoice Number: SI-2026-010\nCustomer: Harbor Technology LLC\nCurrency: EUR\nSubtotal: 314.00\nTax Amount: 28.26\nTotal Amount: 342.26\nDue Date: 2027-01-25"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "SALES_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "SI-2026-010",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: SI-2026-010"
+          }
+        ]
+      },
+      "customerName": {
+        "value": "Harbor Technology LLC",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Customer: Harbor Technology LLC"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": null,
+        "evidence": []
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: EUR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "314.00",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 314.00"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "28.26",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 28.26"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "342.26",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 342.26"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-25",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-25"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-EN-001",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "en",
+    "templateId": "PI-TEMPLATE-01",
+    "fileFormat": "TEXT_PDF",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": null,
+    "split": "TRAIN",
+    "sourceFile": "PI-EN-001.pdf",
+    "groundTruthFile": "PI-EN-001.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "PURCHASE INVOICE\nInvoice Number: PI-2026-001\nSupplier: Northstar Supplies Ltd.\nIssue Date: 2026-12-03\nCurrency: IRR\nSubtotal: 1,337,500\nTax Amount: 120,375\nTotal Amount: 1,457,875\nDue Date: 2027-01-16"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-001",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: PI-2026-001"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "Northstar Supplies Ltd.",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Supplier: Northstar Supplies Ltd."
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-03",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Issue Date: 2026-12-03"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "1337500",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 1,337,500"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "120375",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 120,375"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1457875",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 1,457,875"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-16",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-16"
+          }
+        ]
+      }
+    }
+  }
+}

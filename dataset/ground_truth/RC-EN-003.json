@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-EN-003",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "en",
+    "templateId": "RC-TEMPLATE-02",
+    "fileFormat": "TEXT_PDF",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "MIXED",
+    "imageQuality": null,
+    "split": "TRAIN",
+    "sourceFile": "RC-EN-003.pdf",
+    "groundTruthFile": "RC-EN-003.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "PAYMENT RECEIPT\nReceipt Number: RC-2026-003\nPayment Date: 2026-12-09\nCurrency: IRR\nAmount Received: 1,648,625 IRR\nPayment Method: CASH"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-003",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Receipt Number: RC-2026-003"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-09",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Payment Date: 2026-12-09"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: IRR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1648625",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Amount Received: 1,648,625 IRR"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "CASH",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Payment Method: CASH"
+          }
+        ]
+      }
+    }
+  }
+}

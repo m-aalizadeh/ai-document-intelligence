@@ -1,0 +1,398 @@
+{
+  "datasetVersion": "1.0",
+  "validationStatus": "PASS",
+  "generatedArtifacts": {
+    "sourceDocuments": 60,
+    "groundTruthRecords": 60
+  },
+  "inventory": {
+    "rows": 60,
+    "uniqueSampleIds": 60,
+    "byDocumentType": {
+      "PURCHASE_INVOICE": 20,
+      "SALES_INVOICE": 20,
+      "RECEIPT": 20
+    },
+    "byLanguage": {
+      "fa": 30,
+      "en": 30
+    },
+    "byFileFormat": {
+      "TEXT_PDF": 18,
+      "SCANNED_PDF": 18,
+      "IMAGE": 24
+    },
+    "bySplit": {
+      "TRAIN": 36,
+      "VALIDATION": 12,
+      "TEST": 12
+    }
+  },
+  "checks": {
+    "filePairsChecked": 60,
+    "evidenceSpansChecked": 414,
+    "evidenceFailures": [],
+    "textAndScannedPdfChecks": [
+      {
+        "sampleId": "PI-FA-001",
+        "type": "text_pdf",
+        "extractedChars": 213,
+        "expectedChars": 180
+      },
+      {
+        "sampleId": "PI-FA-002",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "PI-FA-003",
+        "type": "text_pdf",
+        "extractedChars": 213,
+        "expectedChars": 180
+      },
+      {
+        "sampleId": "PI-FA-005",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "PI-FA-007",
+        "type": "text_pdf",
+        "extractedChars": 217,
+        "expectedChars": 184
+      },
+      {
+        "sampleId": "PI-FA-008",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "PI-EN-001",
+        "type": "text_pdf",
+        "extractedChars": 253,
+        "expectedChars": 200
+      },
+      {
+        "sampleId": "PI-EN-002",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "PI-EN-003",
+        "type": "text_pdf",
+        "extractedChars": 250,
+        "expectedChars": 197
+      },
+      {
+        "sampleId": "PI-EN-005",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "PI-EN-007",
+        "type": "text_pdf",
+        "extractedChars": 251,
+        "expectedChars": 198
+      },
+      {
+        "sampleId": "PI-EN-008",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "SI-FA-001",
+        "type": "text_pdf",
+        "extractedChars": 208,
+        "expectedChars": 174
+      },
+      {
+        "sampleId": "SI-FA-002",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "SI-FA-003",
+        "type": "text_pdf",
+        "extractedChars": 208,
+        "expectedChars": 174
+      },
+      {
+        "sampleId": "SI-FA-005",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "SI-FA-007",
+        "type": "text_pdf",
+        "extractedChars": 212,
+        "expectedChars": 178
+      },
+      {
+        "sampleId": "SI-FA-008",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "SI-EN-001",
+        "type": "text_pdf",
+        "extractedChars": 250,
+        "expectedChars": 197
+      },
+      {
+        "sampleId": "SI-EN-002",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "SI-EN-003",
+        "type": "text_pdf",
+        "extractedChars": 247,
+        "expectedChars": 194
+      },
+      {
+        "sampleId": "SI-EN-005",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "SI-EN-007",
+        "type": "text_pdf",
+        "extractedChars": 248,
+        "expectedChars": 195
+      },
+      {
+        "sampleId": "SI-EN-008",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "RC-FA-001",
+        "type": "text_pdf",
+        "extractedChars": 149,
+        "expectedChars": 115
+      },
+      {
+        "sampleId": "RC-FA-002",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "RC-FA-003",
+        "type": "text_pdf",
+        "extractedChars": 160,
+        "expectedChars": 126
+      },
+      {
+        "sampleId": "RC-FA-005",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "RC-FA-007",
+        "type": "text_pdf",
+        "extractedChars": 149,
+        "expectedChars": 115
+      },
+      {
+        "sampleId": "RC-FA-008",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "RC-EN-001",
+        "type": "text_pdf",
+        "extractedChars": 189,
+        "expectedChars": 136
+      },
+      {
+        "sampleId": "RC-EN-002",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "RC-EN-003",
+        "type": "text_pdf",
+        "extractedChars": 187,
+        "expectedChars": 134
+      },
+      {
+        "sampleId": "RC-EN-005",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      },
+      {
+        "sampleId": "RC-EN-007",
+        "type": "text_pdf",
+        "extractedChars": 196,
+        "expectedChars": 143
+      },
+      {
+        "sampleId": "RC-EN-008",
+        "type": "scanned_pdf",
+        "embeddedImages": 1,
+        "textLayerChars": 0
+      }
+    ],
+    "imageIntegrityChecks": [
+      {
+        "sampleId": "PI-FA-004",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "PI-FA-006",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "PI-FA-009",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "PI-FA-010",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "PI-EN-004",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "PI-EN-006",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "PI-EN-009",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "PI-EN-010",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "SI-FA-004",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "SI-FA-006",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "SI-FA-009",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "SI-FA-010",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "SI-EN-004",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "SI-EN-006",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "SI-EN-009",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "SI-EN-010",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "RC-FA-004",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "RC-FA-006",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "RC-FA-009",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "RC-FA-010",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "RC-EN-004",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "RC-EN-006",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "RC-EN-009",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "sampleId": "RC-EN-010",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "issues": []
+  },
+  "visualQA": {
+    "contactSheetsCreated": [
+      "reports/fa_all_samples_contact_sheet.jpg",
+      "reports/en_all_samples_contact_sheet.jpg"
+    ],
+    "contactSheetCoverage": 60,
+    "persianRTLRendering": "Corrected and visually inspected across all 30 Persian samples in the contact sheet; one full-resolution Persian text-PDF sample also inspected.",
+    "limitations": "Contact-sheet review is not a full human transcription audit of every individual image at native resolution."
+  },
+  "notes": [
+    "Persian PDFs are regenerated using WeasyPrint/Pango RTL shaping.",
+    "Text PDFs retain a selectable text layer; scanned PDFs contain raster pages without a text layer.",
+    "Image quality labels are applied deterministically by category for blurred, low-resolution, noisy, and rotated samples.",
+    "OCR ground truth and field evidence are generated from the same source transcript; visual contact sheets are included for human spot review."
+  ],
+  "acceptance": {
+    "all60FilesPaired": true,
+    "allGroundTruthSchemaAndEvidenceChecksPassed": true,
+    "allInvoiceArithmeticChecksPassed": true,
+    "allFormatsAndSplitsMatchTargets": true
+  }
+}

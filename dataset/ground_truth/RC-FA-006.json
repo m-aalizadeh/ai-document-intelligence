@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-FA-006",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "fa",
+    "templateId": "RC-TEMPLATE-03",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "JALALI",
+    "digitStyle": "MIXED",
+    "imageQuality": "NOISY",
+    "split": "TRAIN",
+    "sourceFile": "RC-FA-006.png",
+    "groundTruthFile": "RC-FA-006.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "رسید دریافت وجه\nشماره رسید: RC-۲۰۲۶-۰۰۶\nتاریخ پرداخت: ۱۴۰۵/۱۰/۱۰\nارز: IRR\nمبلغ دریافتی: ۱,۹۳۴,۷۵۰ ریال\nروش پرداخت: چک"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-006",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره رسید: RC-۲۰۲۶-۰۰۶"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-31",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ پرداخت: ۱۴۰۵/۱۰/۱۰"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1934750",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ دریافتی: ۱,۹۳۴,۷۵۰ ریال"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "CHEQUE",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "روش پرداخت: چک"
+          }
+        ]
+      }
+    }
+  }
+}

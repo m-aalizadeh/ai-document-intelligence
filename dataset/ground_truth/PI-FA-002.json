@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-FA-002",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "fa",
+    "templateId": "PI-TEMPLATE-01",
+    "fileFormat": "SCANNED_PDF",
+    "dateCalendar": "JALALI",
+    "digitStyle": "ARABIC",
+    "imageQuality": "BLURRED",
+    "split": "TRAIN",
+    "sourceFile": "PI-FA-002.pdf",
+    "groundTruthFile": "PI-FA-002.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "فاکتور خرید\nشماره فاکتور: PI-٢٠٢٦-٠٠٢\nتأمین‌کننده: گروه بازرگانی سپهر\nتاریخ صدور: ۱۴۰۵/۰۹/۲۵\nارز: IRR\nمبلغ قبل از مالیات: ١,٤٢٥,٠٠٠\nمالیات: ١٢٨,٢٥٠\nمبلغ کل: ١,٥٥٣,٢٥٠\nتاریخ سررسید: ٢٠٢٧-٠١-١٧"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-002",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره فاکتور: PI-٢٠٢٦-٠٠٢"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "گروه بازرگانی سپهر",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تأمین‌کننده: گروه بازرگانی سپهر"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-16",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ صدور: ۱۴۰۵/۰۹/۲۵"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "1425000",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ قبل از مالیات: ١,٤٢٥,٠٠٠"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "128250",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مالیات: ١٢٨,٢٥٠"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1553250",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ کل: ١,٥٥٣,٢٥٠"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-17",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ سررسید: ٢٠٢٧-٠١-١٧"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "SI-EN-002",
+  "metadata": {
+    "documentType": "SALES_INVOICE",
+    "language": "en",
+    "templateId": "SI-TEMPLATE-01",
+    "fileFormat": "SCANNED_PDF",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": "CLEAN",
+    "split": "TRAIN",
+    "sourceFile": "SI-EN-002.pdf",
+    "groundTruthFile": "SI-EN-002.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "SALES INVOICE\nInvoice Number: SI-2026-002\nCustomer: Blue River Trading GmbH\nIssue Date: 2026-12-26\nCurrency: EUR\nSubtotal: 159.20\nTax Amount: 14.33\nTotal Amount: 173.53\nDue Date: 2027-01-17"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "SALES_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "SI-2026-002",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: SI-2026-002"
+          }
+        ]
+      },
+      "customerName": {
+        "value": "Blue River Trading GmbH",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Customer: Blue River Trading GmbH"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-26",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Issue Date: 2026-12-26"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: EUR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "159.20",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 159.20"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "14.33",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 14.33"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "173.53",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 173.53"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-17",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-17"
+          }
+        ]
+      }
+    }
+  }
+}

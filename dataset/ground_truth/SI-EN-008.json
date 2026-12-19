@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "SI-EN-008",
+  "metadata": {
+    "documentType": "SALES_INVOICE",
+    "language": "en",
+    "templateId": "SI-TEMPLATE-04",
+    "fileFormat": "SCANNED_PDF",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": "ROTATED",
+    "split": "VALIDATION",
+    "sourceFile": "SI-EN-008.pdf",
+    "groundTruthFile": "SI-EN-008.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "SALES INVOICE\nInvoice Number: SI-2026-008\nCustomer: Orion Wholesale GmbH\nIssue Date: 2026-12-04\nCurrency: EUR\nSubtotal: 275.30\nTax Amount: 24.78\nTotal Amount: 300.08\nDue Date: 2027-01-23"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "SALES_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "SI-2026-008",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: SI-2026-008"
+          }
+        ]
+      },
+      "customerName": {
+        "value": "Orion Wholesale GmbH",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Customer: Orion Wholesale GmbH"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-04",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Issue Date: 2026-12-04"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: EUR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "275.30",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 275.30"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "24.78",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 24.78"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "300.08",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 300.08"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-23",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-23"
+          }
+        ]
+      }
+    }
+  }
+}

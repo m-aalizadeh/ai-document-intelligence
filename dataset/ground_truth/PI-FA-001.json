@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-FA-001",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "fa",
+    "templateId": "PI-TEMPLATE-01",
+    "fileFormat": "TEXT_PDF",
+    "dateCalendar": "JALALI",
+    "digitStyle": "PERSIAN",
+    "imageQuality": null,
+    "split": "TRAIN",
+    "sourceFile": "PI-FA-001.pdf",
+    "groundTruthFile": "PI-FA-001.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "فاکتور خرید\nشماره فاکتور: PI-۲۰۲۶-۰۰۱\nتأمین‌کننده: شرکت آریا تجارت\nتاریخ صدور: ۱۴۰۵/۱۰/۱۰\nارز: EUR\nمبلغ قبل از مالیات: ۱۳۹.۸۵\nمالیات: ۱۲.۵۹\nمبلغ کل: ۱۵۲.۴۴\nتاریخ سررسید: ۲۰۲۷-۰۱-۱۶"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-001",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره فاکتور: PI-۲۰۲۶-۰۰۱"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "شرکت آریا تجارت",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تأمین‌کننده: شرکت آریا تجارت"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-31",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ صدور: ۱۴۰۵/۱۰/۱۰"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: EUR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "139.85",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ قبل از مالیات: ۱۳۹.۸۵"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "12.59",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مالیات: ۱۲.۵۹"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "152.44",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ کل: ۱۵۲.۴۴"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-16",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ سررسید: ۲۰۲۷-۰۱-۱۶"
+          }
+        ]
+      }
+    }
+  }
+}

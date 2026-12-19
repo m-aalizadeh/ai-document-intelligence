@@ -1,0 +1,94 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-EN-005",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "en",
+    "templateId": "PI-TEMPLATE-03",
+    "fileFormat": "SCANNED_PDF",
+    "dateCalendar": "NOT_PRESENT",
+    "digitStyle": "LATIN",
+    "imageQuality": "CLEAN",
+    "split": "TRAIN",
+    "sourceFile": "PI-EN-005.pdf",
+    "groundTruthFile": "PI-EN-005.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "PURCHASE INVOICE\nInvoice Number: PI-2026-005\nSupplier: Silverline Retail Co.\nCurrency: IRR\nSubtotal: 1,687,500\nTax Amount: 151,875\nTotal Amount: 1,839,375\nDue Date: 2027-01-20"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-005",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: PI-2026-005"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "Silverline Retail Co.",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Supplier: Silverline Retail Co."
+          }
+        ]
+      },
+      "issueDate": {
+        "value": null,
+        "evidence": []
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "1687500",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 1,687,500"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "151875",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 151,875"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1839375",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 1,839,375"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-20",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-20"
+          }
+        ]
+      }
+    }
+  }
+}

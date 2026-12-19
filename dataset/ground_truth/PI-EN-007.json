@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-EN-007",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "en",
+    "templateId": "PI-TEMPLATE-04",
+    "fileFormat": "TEXT_PDF",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": null,
+    "split": "VALIDATION",
+    "sourceFile": "PI-EN-007.pdf",
+    "groundTruthFile": "PI-EN-007.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "PURCHASE INVOICE\nInvoice Number: PI-2026-007\nSupplier: Maple Consulting Ltd.\nIssue Date: 2026-12-21\nCurrency: IRR\nSubtotal: 1,862,500\nTax Amount: 167,625\nTotal Amount: 2,030,125\nDue Date: 2027-01-22"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-007",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: PI-2026-007"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "Maple Consulting Ltd.",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Supplier: Maple Consulting Ltd."
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-21",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Issue Date: 2026-12-21"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "1862500",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 1,862,500"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "167625",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 167,625"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "2030125",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 2,030,125"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-22",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-22"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-FA-008",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "fa",
+    "templateId": "PI-TEMPLATE-04",
+    "fileFormat": "SCANNED_PDF",
+    "dateCalendar": "JALALI",
+    "digitStyle": "PERSIAN",
+    "imageQuality": "CLEAN",
+    "split": "VALIDATION",
+    "sourceFile": "PI-FA-008.pdf",
+    "groundTruthFile": "PI-FA-008.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "فاکتور خرید\nشماره فاکتور: PI-۲۰۲۶-۰۰۸\nتأمین‌کننده: بازرگانی نیلوفر\nتاریخ صدور: ۱۴۰۵/۰۹/۲۲\nارز: IRR\nمبلغ قبل از مالیات: ۱,۹۵۰,۰۰۰\nمالیات: ۱۷۵,۵۰۰\nمبلغ کل: ۲,۱۲۵,۵۰۰\nتاریخ سررسید: ۲۰۲۷-۰۱-۲۳"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-008",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره فاکتور: PI-۲۰۲۶-۰۰۸"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "بازرگانی نیلوفر",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تأمین‌کننده: بازرگانی نیلوفر"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-13",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ صدور: ۱۴۰۵/۰۹/۲۲"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "1950000",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ قبل از مالیات: ۱,۹۵۰,۰۰۰"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "175500",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مالیات: ۱۷۵,۵۰۰"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "2125500",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ کل: ۲,۱۲۵,۵۰۰"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-23",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ سررسید: ۲۰۲۷-۰۱-۲۳"
+          }
+        ]
+      }
+    }
+  }
+}

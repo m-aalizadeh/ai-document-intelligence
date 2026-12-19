@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-EN-004",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "en",
+    "templateId": "PI-TEMPLATE-02",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": "CLEAN",
+    "split": "TRAIN",
+    "sourceFile": "PI-EN-004.png",
+    "groundTruthFile": "PI-EN-004.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "PURCHASE INVOICE\nInvoice Number: PI-2026-004\nSupplier: Atlas Business Services\nIssue Date: 2026-12-12\nCurrency: EUR\nSubtotal: 197.90\nTax Amount: 17.81\nTotal Amount: 215.71\nDue Date: 2027-01-19"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-004",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Invoice Number: PI-2026-004"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "Atlas Business Services",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Supplier: Atlas Business Services"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-12",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Issue Date: 2026-12-12"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: EUR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "197.90",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Subtotal: 197.90"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "17.81",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Tax Amount: 17.81"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "215.71",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Total Amount: 215.71"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-19",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Due Date: 2027-01-19"
+          }
+        ]
+      }
+    }
+  }
+}

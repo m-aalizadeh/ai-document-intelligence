@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "SI-FA-004",
+  "metadata": {
+    "documentType": "SALES_INVOICE",
+    "language": "fa",
+    "templateId": "SI-TEMPLATE-02",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "LATIN",
+    "imageQuality": "LOW_RESOLUTION",
+    "split": "TRAIN",
+    "sourceFile": "SI-FA-004.png",
+    "groundTruthFile": "SI-FA-004.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "فاکتور فروش\nشماره فاکتور: SI-2026-004\nمشتری: توسعه داده نوین\nتاریخ صدور: 2026-12-22\nارز: IRR\nمبلغ قبل از مالیات: 1,600,000\nمالیات: 144,000\nمبلغ کل: 1,744,000\nتاریخ سررسید: 2027-01-19"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "SALES_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "SI-2026-004",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره فاکتور: SI-2026-004"
+          }
+        ]
+      },
+      "customerName": {
+        "value": "توسعه داده نوین",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مشتری: توسعه داده نوین"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-22",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ صدور: 2026-12-22"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "1600000",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ قبل از مالیات: 1,600,000"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "144000",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مالیات: 144,000"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1744000",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ کل: 1,744,000"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-19",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ سررسید: 2027-01-19"
+          }
+        ]
+      }
+    }
+  }
+}

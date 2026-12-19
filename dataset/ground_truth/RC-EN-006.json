@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "RC-EN-006",
+  "metadata": {
+    "documentType": "RECEIPT",
+    "language": "en",
+    "templateId": "RC-TEMPLATE-03",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "GREGORIAN",
+    "digitStyle": "MIXED",
+    "imageQuality": "ROTATED",
+    "split": "TRAIN",
+    "sourceFile": "RC-EN-006.png",
+    "groundTruthFile": "RC-EN-006.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "PAYMENT RECEIPT\nReceipt Number: RC-2026-006\nPayment Date: 2026-12-18\nCurrency: EUR\nAmount Received: 257.89 EUR\nPayment Method: UNKNOWN"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "RECEIPT",
+    "fields": {
+      "documentNumber": {
+        "value": "RC-2026-006",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Receipt Number: RC-2026-006"
+          }
+        ]
+      },
+      "receiptDate": {
+        "value": "2026-12-18",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Payment Date: 2026-12-18"
+          }
+        ]
+      },
+      "currency": {
+        "value": "EUR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Currency: EUR"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "257.89",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Amount Received: 257.89 EUR"
+          }
+        ]
+      },
+      "paymentMethod": {
+        "value": "UNKNOWN",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "Payment Method: UNKNOWN"
+          }
+        ]
+      }
+    }
+  }
+}

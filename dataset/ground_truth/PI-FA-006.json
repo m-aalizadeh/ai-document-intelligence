@@ -1,0 +1,99 @@
+{
+  "datasetVersion": "1.0",
+  "sampleId": "PI-FA-006",
+  "metadata": {
+    "documentType": "PURCHASE_INVOICE",
+    "language": "fa",
+    "templateId": "PI-TEMPLATE-03",
+    "fileFormat": "IMAGE",
+    "dateCalendar": "JALALI",
+    "digitStyle": "MIXED",
+    "imageQuality": "LOW_RESOLUTION",
+    "split": "TRAIN",
+    "sourceFile": "PI-FA-006.png",
+    "groundTruthFile": "PI-FA-006.json"
+  },
+  "ocrGroundTruth": [
+    {
+      "pageNumber": 1,
+      "text": "فاکتور خرید\nشماره فاکتور: PI-۲۰۲۶-۰۰۶\nتأمین‌کننده: شرکت راهکار شرق\nتاریخ صدور: ۱۴۰۵/۱۰/۱۰\nارز: IRR\nمبلغ قبل از مالیات: ۱,۷۷۵,۰۰۰\nمالیات: ۱۵۹,۷۵۰\nمبلغ کل: ۱,۹۳۴,۷۵۰\nتاریخ سررسید: 2027-01-21"
+    }
+  ],
+  "groundTruth": {
+    "documentType": "PURCHASE_INVOICE",
+    "fields": {
+      "documentNumber": {
+        "value": "PI-2026-006",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "شماره فاکتور: PI-۲۰۲۶-۰۰۶"
+          }
+        ]
+      },
+      "supplierName": {
+        "value": "شرکت راهکار شرق",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تأمین‌کننده: شرکت راهکار شرق"
+          }
+        ]
+      },
+      "issueDate": {
+        "value": "2026-12-31",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ صدور: ۱۴۰۵/۱۰/۱۰"
+          }
+        ]
+      },
+      "currency": {
+        "value": "IRR",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "ارز: IRR"
+          }
+        ]
+      },
+      "subtotal": {
+        "value": "1775000",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ قبل از مالیات: ۱,۷۷۵,۰۰۰"
+          }
+        ]
+      },
+      "taxAmount": {
+        "value": "159750",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مالیات: ۱۵۹,۷۵۰"
+          }
+        ]
+      },
+      "totalAmount": {
+        "value": "1934750",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "مبلغ کل: ۱,۹۳۴,۷۵۰"
+          }
+        ]
+      },
+      "dueDate": {
+        "value": "2027-01-21",
+        "evidence": [
+          {
+            "pageNumber": 1,
+            "text": "تاریخ سررسید: 2027-01-21"
+          }
+        ]
+      }
+    }
+  }
+}
