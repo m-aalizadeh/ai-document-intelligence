@@ -1,5 +1,6 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { randomUUID } from 'crypto';
+import { isValidFileSignature } from './utils/validation.js';
 
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
 
@@ -15,6 +16,12 @@ export class DocumentsService {
     if (!ALLOWED_MIME_TYPES.includes(file.mimetype)) {
       throw new BadRequestException(
         'Only PDF, JPEG, and PNG files are allowed.',
+      );
+    }
+
+    if (!isValidFileSignature(file)) {
+      throw new BadRequestException(
+        'File content does not match the declared file type.',
       );
     }
 
